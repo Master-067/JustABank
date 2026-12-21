@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.sqlite3
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment secrets
+.env
+.env.*
+
+# Keep example environment files
+!.env.example
+
+# Django
+staticfiles/
+media/
+
+# IDE
+.idea/
+
+# Node
+node_modules/
+dist/
+
+# Test artifacts
+.pytest_cache/
+.coverage
