@@ -44,6 +44,7 @@ INSTALLED_APPS = [
     'django.contrib.staticfiles',
 
     # JustABank applications
+"rest_framework",
     "apps.accounts.apps.AccountsConfig",
 ]
 
